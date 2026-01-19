@@ -1,0 +1,38 @@
+
+body {
+    padding-top: 56px; 
+    font-family: Arial, sans-serif;
+}
+.hero {
+    background: url("images/hero.jpg") center/cover no-repeat;
+    padding: 120px 0;
+}
+.card img {
+    height: 180px;
+    object-fit: cover;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    transition: 0.3s ease;
+}
+footer a:hover {
+    color: #ffc107;
+    transition: color 0.3s;
+}
+@media (max-width: 576px) {
+    .hero h1 {
+        font-size: 1.8rem;
+    }
+    .hero p {
+        font-size: 0.95rem;
+    }
+
+    .card img {
+        height: 300px;
+    }
+
+    footer p {
+        font-size: 0.85rem;
+    }
+}
